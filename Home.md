@@ -13,3 +13,4 @@ cordova plugin add cordova-plugin-camera
 ## 前端框架使用ionic
 [ionic 文档，据说为phonegap而生](http://ionicframework.com/)
 [ionic 安装](http://blog.csdn.net/zhenzigis/article/details/50910835/)
+[andriod skd安装](https://gist.github.com/Erichain/0ac3a6aaca0c28ad6551)
