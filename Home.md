@@ -9,3 +9,6 @@ happy准备hello world中，竟然有当初学C是写hello world的期待感~
 ### 安装camera控件
 安装node 和 cordova [mac 安装cordova](https://evothings.com/doc/build/cordova-install-osx.html)
 cordova plugin add cordova-plugin-camera
+
+## 前端框架使用ionic
+[ionic 文档，据说为phonegap而生](http://ionicframework.com/)
