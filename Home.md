@@ -5,9 +5,7 @@
 [**link**](https://github.com/SUTFutureCoder/CloudCamera/wiki/phone-Gap-%E5%89%8D%E7%AB%AF%E8%B0%83%E7%A0%94)
 
 ## 后端
-### 使用workerman通过websocket发送二进制数据
+### 保存摄像头流媒体为视频
 
-
-### 后端保存二进制数据为图片并生成视频
 
 
